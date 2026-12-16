@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pilih Gantunganmu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Rancang Gantunganmu</h1>
+<p class="s">Main dulu, pilih tas, warna & gantungan. Ketuk tasnya untuk bunyiin lonceng!</p>
+<div class="bar"><i id="pb"></i></div><div class="lv" id="lv"></div>
+<div id="stage">
+  <svg viewBox="0 0 300 300" id="bagsvg"><g id="bag"></g></svg>
+  <div id="charm"></div>
+  <div id="cap"></div>
+</div>
+
+<div class="card"><h2>Level 1 · Pilih tas</h2><div class="row" id="bags"></div></div>
+<div class="card"><h2>Level 2 · Pilih warna tas</h2><div class="row" id="cols"></div></div>
+<div class="card"><h2>Level 3 · Pilih gantungan</h2><div class="tabs row" id="tabs"></div><div class="grid" id="grid"></div></div>
+<div class="card"><h2>Level 4 · Keranjang</h2>
+  <button class="btn" id="add">➕ Tambah ke keranjang</button>
+  <p class="s" style="margin-top:8px">Mau beli lebih dari satu? Pilih tas, warna & gantungan lagi, lalu tambah lagi.</p>
+  <div id="cart"></div>
+</div>
+<div class="card"><h2>Level 5 · Data pemesan</h2>
+  <label for="nm">Nama</label><input id="nm" placeholder="Nama lengkap" autocomplete="name">
+  <label for="ad">Alamat</label><textarea id="ad" rows="3" placeholder="Alamat lengkap pengiriman" autocomplete="street-address"></textarea>
+  <button class="btn" id="send" disabled>💬 Kirim pesanan ke WhatsApp</button>
+  <button class="btn alt" id="dl" disabled>📸 Simpan nota (gambar)</button>
+  <div id="msg">Tambahkan pesanan ke keranjang dulu ya.</div>
+</div>
+</main>
+<div id="nota"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
